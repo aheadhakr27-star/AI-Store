@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Tajawal', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #09090e;
+    color: #f4f4f5;
+  }
+}
+
+/* Custom scrollbar for sleek dark experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0c14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a223e;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4c3275;
+}
+
+/* Tabular figures for pricing and statistics */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

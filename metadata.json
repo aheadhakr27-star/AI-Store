@@ -1,0 +1,6 @@
+{
+  "name": "AppSouq AI | سوق التطبيقات وأدوات الذكاء الاصطناعي",
+  "description": "منصة التجارة الإلكترونية الشاملة لشراء وبيع التطبيقات وأدوات الذكاء الاصطناعي مع دعم وسائل الدفع المصرية: فودافون كاش، أورنج كاش، اتصالات كاش، وي كاش وفوري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
